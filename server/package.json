@@ -26,8 +26,8 @@
     "rxjs": "^7.8.2"
   },
   "devDependencies": {
-    "@nestjs/testing": "^12.2.0",
+    "@nestjs/testing": "^12.7.6",
     "@types/express": "^5.0.2",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   }
 }
